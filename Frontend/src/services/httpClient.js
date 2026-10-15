@@ -1,7 +1,8 @@
 import axios from "axios";
+import API_URL from "./api";
 
 const http = axios.create({
-  baseURL: import.meta.env.VITE_API_URL || "http://localhost:8000", // updated to fallback
+  baseURL: API_URL,
 });
 
 // Automatically attach token to every request
